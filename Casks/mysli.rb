@@ -4,10 +4,10 @@ cask "mysli" do
 
   url "https://github.com/ChristianVilen/mysli/releases/download/#{version}/Mysli.zip"
   name "Mysli"
-  desc "Menu bar tools for screenshots, clipboard, window tiling, Keep Awake and meetings"
+  desc "Menu bar tools for screenshots, clipboard, window tiling, Keep Awake, meetings"
   homepage "https://christianvilen.github.io/mysli"
 
-  depends_on macos: ">= :tahoe"
+  depends_on macos: :tahoe
 
   app "Mysli.app"
 end
