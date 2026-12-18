@@ -1,6 +1,6 @@
 cask "mysli" do
-  version "V1.2.4"
-  sha256 "98007b6fafbee2ec4023faab75bdc03f5617d863a74591ca4b184f77374eb734"
+  version "V1.3.0"
+  sha256 "bfdcb0421d0303dd648cd04fb64cadc11b5a5121c70abb6089cf960edcbb93ca"
 
   url "https://github.com/ChristianVilen/mysli/releases/download/#{version}/Mysli.zip"
   name "Mysli"
